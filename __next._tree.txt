@@ -1,2 +1,2 @@
 :HL["/rangegate-web/_next/static/chunks/3_f0xt2xtd79k.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"fLTpZdrrwii4pgX618qT_"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"T0qaQy6J3KsgdF2xHlLKv"}
